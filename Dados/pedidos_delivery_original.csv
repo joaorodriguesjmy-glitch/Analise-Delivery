@@ -1,0 +1,667 @@
+id_pedido,data_pedido,bairro,chuva,distancia_km,tempo_entrega_min,valor_pedido,forma_pagamento,avaliacao
+1,02/03/2026,Centro,Não,1.8,26.0,26.91,Pix,
+2,02/03/2026,Cohab,Não,9.4,41.0,36.88,Pix,4
+3,02/03/2026,Cohama,Não,3.9,32.0,45.01,Pix,4
+4,02/03/2026,Cohab,Não,7.9,43.0,40.85,Cartão de crédito,4
+5,02/03/2026,Centro,Não,3.2,29.0,74.56,Pix,5
+6,02/03/2026,Centro,Não,1.6,19.0,26.66,Cartão de crédito,4
+7,03/03/2026,Cohab,Sim,9.5,66.0,150.09,Dinheiro,3
+8,03/03/2026,Turu,Sim,7.8,45.0,33.55,Pix,4
+9,03/03/2026,Anil,Sim,5.2,41.0,25.38,Pix,4
+10,04/03/2026,Centro,Não,2.1,37.0,27.95,Cartão de débito,4
+11,04/03/2026,São Francisco,Não,4.0,29.0,39.71,Dinheiro,5
+12,04/03/2026,Centro,Não,1.5,15.0,43.71,Cartão de crédito,
+13,04/03/2026,Anil,Não,5.3,42.0,44.64,Cartão de crédito,5
+14,04/03/2026,centro,Não,4.8,33.0,23.31,Pix,5
+15,04/03/2026,Anil,Não,4.8,30.0,78.07,Cartão de débito,5
+16,05/03/2026,Renascença,Não,4.6,36.0,16.08,Cartão de crédito,4
+17,05/03/2026,Calhau,Não,5.4,32.0,61.08,Cartão de crédito,5
+18,05/03/2026,Centro,Não,3.6,26.0,34.9,Cartão de crédito,
+19,05/03/2026,São Francisco,Não,3.3,24.0,36.57,Cartão de crédito,5
+20,05/03/2026,Centro,Não,3.1,29.0,125.57,Cartão de crédito,4
+21,06/03/2026,Turu,Sim,6.2,41.0,27.26,Cartão de crédito,3
+22,06/03/2026,Cohama,Sim,8.6,44.0,24.69,Cartão de débito,5
+23,06/03/2026,Centro,Sim,2.6,36.0,88.05,Pix,4
+24,06/03/2026,São Francisco,sim,4.0,36.0,38.08,Pix,4
+25,06/03/2026,Centro,Sim,3.3,33.0,50.01,Cartão de crédito,5
+26,06/03/2026,Renascença,Sim,4.6,40.0,29.23,Pix,4
+27,06/03/2026,Renascença,Sim,6.4,48.0,28.69,Pix,4
+28,07/03/2026,Centro,Não,2.7,27.0,78.43,Cartão de crédito,5
+29,07/03/2026,Calhau,Não,6.9,36.0,18.35,Pix,5
+30,07/03/2026,Cohama,Não,7.0,37.0,39.35,Cartão de crédito,4
+31,07/03/2026,São Francisco,Não,4.2,41.0,68.71,Cartão de crédito,5
+32,07/03/2026,Calhau,Não,7.5,39.0,41.68,Pix,5
+33,07/03/2026,Renascença,Não,5.4,33.0,68.52,Pix,5
+34,07/03/2026,Centro,Não,1.1,21.0,23.87,Cartão de débito,5
+35,07/03/2026,Cohab,Não,7.7,35.0,41.05,Cartão de crédito,
+36,07/03/2026,Calhau,Não,5.7,42.0,53.19,Cartão de crédito,5
+37,07/03/2026,Cohab,Não,9.0,55.0,15.98,Dinheiro,4
+38,07/03/2026,Centro,Não,4.8,35.0,59.2,Cartão de débito,5
+39,07/03/2026,Cohama,Não,6.3,38.0,45.68,Pix,4
+40,08/03/2026,Anil,Não,4.8,20.0,83.26,Cartão de crédito,5
+41,08/03/2026,Cohama,Não,4.1,23.0,19.68,Pix,5
+42,08/03/2026,São Francisco,nao,3.8,21.0,14.3,Cartão de débito,5
+43,08/03/2026,Anil,Não,5.8,36.0,56.94,Cartão de débito,5
+44,08/03/2026,Renascença,Não,4.3,32.0,58.51,Dinheiro,5
+45,08/03/2026,Centro,Não,2.9,32.0,16.5,Cartão de débito,4
+46,08/03/2026,Anil,Não,4.2,35.0,35.58,Cartão de débito,5
+46,08/03/2026,Anil,Não,4.2,35.0,35.58,Cartão de débito,5
+47,08/03/2026,Anil,Não,4.9,41.0,42.16,Cartão de débito,4
+48,08/03/2026,Cohab,nao,7.4,38.0,58.07,Dinheiro,3
+49,08/03/2026,Centro,Não,1.8,26.0,38.13,Cartão de crédito,5
+49,08/03/2026,Centro,Não,1.8,26.0,38.13,Cartão de crédito,5
+50,08/03/2026,Centro,Não,2.4,,30.13,Cartão de débito,5
+51,08/03/2026,Turu,Não,7.9,50.0,34.67,Cartão de crédito,5
+52,08/03/2026,Calhau,Não,7.8,44.0,38.13,Pix,5
+53,08/03/2026,Centro,Não,3.1,28.0,65.65,Pix,5
+54,09/03/2026,Centro,Não,2.6,37.0,66.53,Cartão de crédito,5
+55,09/03/2026,Cohab,Não,8.2,44.0,53.44,Cartão de débito,5
+56,09/03/2026,Cohama,Não,6.0,52.0,44.72,Cartão de crédito,4
+57,09/03/2026,São Francisco,Não,3.4,27.0,28.48,Pix,4
+58,09/03/2026,Turu,Não,8.2,47.0,65.92,Pix,4
+59,10/03/2026,Anil,Sim,3.2,44.0,60.51,Cartão de crédito,3
+60,2026-03-10,Cohama,Sim,5.3,56.0,49.19,Pix,4
+61,2026-03-10,Cohab,Sim,8.1,51.0,38.91,Pix,4
+62,10/03/2026,Centro,Sim,2.2,38.0,84.19,Cartão de crédito,4
+63,11/03/2026,Cohab,Não,8.8,54.0,34.37,Pix,4
+64,11/03/2026,Centro,Não,1.1,25.0,31.74,Cartão de crédito,3
+65,11/03/2026,Centro,Não,1.0,16.0,45.22,Cartão de crédito,5
+66,11/03/2026,Cohab,Não,8.7,38.0,55.59,Pix,
+67,12/03/2026,Cohama,sim,6.4,46.0,28.66,Pix,5
+68,12/03/2026,Centro,Sim,2.2,36.0,44.02,Cartão de crédito,4
+69,12/03/2026,Renascença,Sim,3.4,37.0,21.02,Cartão de crédito,5
+70,2026-03-12,Cohab,Sim,8.9,38.0,24.04,Cartão de débito,4
+71,12/03/2026,Centro,Sim,5.4,35.0,27.75,Cartão de crédito,5
+72,12/03/2026,São Francisco,Sim,3.8,48.0,19.23,Pix,4
+73,12/03/2026,Turu,Sim,8.5,53.0,18.2,Pix,4
+74,12/03/2026,Centro,Sim,2.2,29.0,51.6,Cartão de débito,5
+75,12/03/2026,Cohama,Sim,6.6,40.0,44.96,Cartão de crédito,5
+76,12/03/2026,Anil,Sim,3.5,41.0,45.09,Pix,5
+77,13/03/2026,Cohama,Não,5.5,43.0,25.32,Cartão de débito,5
+78,13/03/2026,Anil,Não,4.5,20.0,35.17,Pix,5
+79,13/03/2026,Renascença,Não,5.2,37.0,20.65,Cartão de débito,5
+80,13/03/2026,Renascença,Não,4.1,29.0,53.35,Dinheiro,4
+81,14/03/2026,São Francisco,Não,5.7,34.0,85.67,Pix,5
+82,14/03/2026,Centro,Não,2.0,25.0,69.8,Pix,4
+83,14/03/2026,Cohab,Não,7.4,38.0,38.99,Pix,
+84,14/03/2026,São Francisco,Não,2.9,11.0,57.58,Cartão de crédito,5
+85,14/03/2026,Renascença,Não,5.5,37.0,118.18,Cartão de crédito,5
+86,2026-03-14,Cohab,Não,9.5,50.0,71.04,Cartão de crédito,4
+87,14/03/2026,Renascença,Não,5.4,43.0,32.9,Dinheiro,5
+88,14/03/2026,Cohama,Não,7.1,26.0,27.88,Pix,3
+89,14/03/2026,Centro,Não,1.9,22.0,66.74,Pix,
+90,14/03/2026,Cohama,Não,7.3,34.0,26.85,Pix,4
+91,14/03/2026,Cohama,Não,6.0,40.0,25.39,Pix,4
+92,15/03/2026,São Francisco,Não,2.1,18.0,49.48,Pix,5
+93,15/03/2026,Centro,Não,3.3,29.0,57.4,Pix,
+94,15/03/2026,Calhau,Não,7.7,48.0,25.55,Cartão de débito,4
+95,15/03/2026,Anil,Não,7.2,43.0,34.22,Cartão de débito,4
+96,15/03/2026,São Francisco,Não,2.3,37.0,90.32,Pix,4
+97,15/03/2026,Renascença,Não,5.3,37.0,70.98,Pix,5
+98,15/03/2026,Centro,Não,3.4,17.0,42.0,Pix,4
+99,15/03/2026,Cohab,Não,10.6,58.0,45.37,Cartão de crédito,4
+100,15/03/2026,Centro,Não,1.7,25.0,41.56,Dinheiro,5
+101,15/03/2026,Centro,Não,5.2,39.0,40.66,Cartão de débito,4
+102,2026-03-15,Turu,Não,6.2,36.0,28.91,Cartão de crédito,5
+102,2026-03-15,Turu,Não,6.2,36.0,28.91,Cartão de crédito,5
+103,16/03/2026,Renascença,Sim,5.7,43.0,27.65,Cartão de crédito,5
+104,16/03/2026,Calhau,Sim,8.0,57.0,38.11,Dinheiro,4
+105,16/03/2026,Turu,Sim,7.3,44.0,45.32,Pix,
+106,17/03/2026,Renascença,Sim,3.1,23.0,17.5,Cartão de débito,5
+107,17/03/2026,Turu,Sim,9.0,37.0,48.34,Cartão de crédito,4
+108,17/03/2026,São Francisco,Sim,2.6,28.0,34.92,Pix,
+108,17/03/2026,São Francisco,Sim,2.6,28.0,34.92,Pix,
+109,17/03/2026,Centro,Sim,5.3,42.0,89.05,Cartão de débito,4
+110,17/03/2026,Renascença,Sim,8.3,56.0,29.42,Cartão de crédito,4
+111,18/03/2026,Centro,Não,3.5,17.0,54.6,Pix,4
+112,18/03/2026,cohab,Não,8.6,40.0,58.79,Pix,4
+113,18/03/2026,Turu,Não,7.4,42.0,25.7,Dinheiro,4
+114,18/03/2026,Turu,Não,5.1,33.0,36.62,Cartão de débito,5
+115,19/03/2026,Centro,Sim,1.0,24.0,31.47,Pix,5
+116,19/03/2026,Centro,Sim,4.3,35.0,27.44,Pix,3
+117,19/03/2026,Cohama,Sim,6.1,43.0,82.66,Dinheiro,5
+118,19/03/2026,Anil,Sim,3.5,37.0,24.92,Pix,5
+119,19/03/2026,Cohama,Sim,5.3,48.0,68.09,Cartão de débito,3
+120,19/03/2026,Turu,Sim,9.1,42.0,35.06,Dinheiro,
+121,19/03/2026,Cohab,Sim,8.3,62.0,37.47,Cartão de crédito,
+122,20/03/2026,Centro,Não,4.0,31.0,60.27,Cartão de crédito,5
+123,20/03/2026,Cohama,Não,5.6,37.0,10.82,Cartão de débito,2
+124,20/03/2026,Turu,Não,8.0,45.0,23.97,Pix,5
+125,20/03/2026,Cohab,Não,11.2,52.0,48.6,Pix,4
+126,20/03/2026,Cohama,Não,5.9,35.0,21.89,Pix,4
+127,20/03/2026,Cohama,Não,6.0,34.0,38.56,Pix,5
+128,20/03/2026,Renascença,Não,3.3,35.0,33.6,Cartão de crédito,5
+129,20/03/2026,São Francisco,Não,1.7,24.0,56.32,Cartão de débito,5
+130,21/03/2026,Cohab,Não,9.2,44.0,32.55,Pix,5
+131,21/03/2026,Cohama,Não,7.6,40.0,47.4,Cartão de crédito,4
+132,21/03/2026,São Francisco,Não,4.5,31.0,29.13,Pix,5
+133,21/03/2026,Centro,nao,3.4,32.0,34.17,Cartão de crédito,5
+134,21/03/2026,Cohama,Não,7.7,38.0,19.21,Pix,4
+135,21/03/2026,Centro,Não,2.7,24.0,53.46,Cartão de crédito,5
+136,21/03/2026,Renascença,Não,5.2,21.0,34.33,Cartão de crédito,5
+137,21/03/2026,Calhau,Não,7.8,49.0,44.31,Cartão de crédito,4
+138,21/03/2026,Cohama,Não,6.0,42.0,31.47,Dinheiro,5
+139,21/03/2026,Cohama,Não,7.2,44.0,42.35,Pix,4
+140,22/03/2026,Anil,Não,6.4,33.0,39.37,Pix,
+141,22/03/2026,Anil,Não,4.9,32.0,24.49,Pix,4
+142,22/03/2026,Renascença,Não,4.8,40.0,143.19,Dinheiro,5
+143,22/03/2026,Centro,Não,2.8,29.0,41.59,Cartão de débito,4
+144,22/03/2026,Centro,Não,1.1,25.0,35.71,Cartão de crédito,5
+145,22/03/2026,Cohab,Não,8.7,40.0,70.23,Pix,5
+146,22/03/2026,São Francisco,Não,5.0,40.0,53.32,Pix,5
+147,22/03/2026,Cohama,Não,6.8,30.0,28.29,Pix,5
+148,22/03/2026,Cohab,Não,8.2,36.0,36.3,Pix,5
+149,22/03/2026,Centro,Não,2.6,,25.92,Pix,5
+150,22/03/2026,Cohama,Não,5.7,34.0,35.82,Cartão de débito,5
+151,22/03/2026,Centro,Não,0.5,14.0,35.93,Cartão de débito,5
+152,22/03/2026,Cohama,Não,7.5,41.0,41.13,Cartão de crédito,4
+153,22/03/2026,Turu,Não,4.7,20.0,31.68,Cartão de débito,5
+154,22/03/2026,Centro,Não,2.5,32.0,64.3,Pix,5
+155,23/03/2026,Renascença,Sim,4.1,37.0,20.53,Cartão de crédito,4
+156,23/03/2026,Anil,Sim,7.2,45.0,34.34,Cartão de crédito,3
+157,23/03/2026,Renascença,Sim,3.3,35.0,19.69,Cartão de crédito,5
+158,23/03/2026,Renascença,Sim,5.0,33.0,59.42,Cartão de crédito,5
+159,23/03/2026,Centro,Sim,1.3,28.0,47.68,Pix,5
+160,23/03/2026,Turu,Sim,8.7,51.0,56.69,Pix,5
+161,23/03/2026,Renascença,Sim,3.4,45.0,25.12,Pix,
+162,24/03/2026,Cohama,Não,4.9,46.0,46.24,Cartão de crédito,4
+163,24/03/2026,Anil,Não,4.1,14.0,21.76,Pix,4
+164,24/03/2026,Centro,Não,4.6,32.0,72.29,Cartão de crédito,5
+165,25/03/2026,Anil,Não,4.3,24.0,23.74,Cartão de crédito,3
+166,25/03/2026,cohama,Não,6.4,32.0,40.93,Pix,5
+167,25/03/2026,Centro,Não,4.5,25.0,86.28,Pix,5
+168,25/03/2026,Calhau,Não,6.0,25.0,37.44,Pix,5
+169,26/03/2026,Centro,Não,4.2,31.0,57.86,Cartão de crédito,5
+170,26/03/2026,Renascença,Não,3.5,32.0,54.2,Cartão de crédito,5
+171,26/03/2026,São Francisco,Não,3.1,30.0,30.55,Pix,4
+172,26/03/2026,Cohab,Não,8.9,43.0,69.21,Cartão de débito,3
+173,26/03/2026,Turu,Não,7.6,42.0,22.27,Cartão de débito,5
+174,26/03/2026,Turu,nao,7.7,38.0,33.87,Cartão de crédito,5
+175,26/03/2026,São Francisco,Não,1.6,19.0,24.03,Cartão de crédito,5
+176,27/03/2026,Cohab,Sim,7.7,52.0,52.17,Cartão de débito,4
+177,27/03/2026,Turu,Sim,5.7,50.0,28.73,Cartão de crédito,4
+178,27/03/2026,Calhau,Sim,6.8,52.0,46.15,Pix,4
+179,27/03/2026,Renascença,Sim,2.2,26.0,60.01,Pix,5
+180,27/03/2026,São Francisco,Sim,4.1,42.0,136.98,Cartão de crédito,4
+181,27/03/2026,Cohama,Sim,6.5,42.0,25.42,Dinheiro,5
+182,27/03/2026,Cohab,Sim,9.6,54.0,36.1,Dinheiro,3
+183,27/03/2026,Centro,Sim,3.9,49.0,49.89,Cartão de crédito,4
+184,27/03/2026,Turu,Sim,7.2,45.0,61.09,Dinheiro,5
+185,27/03/2026,Renascença,Sim,5.0,34.0,73.54,Cartão de débito,5
+186,28/03/2026,Anil,nao,6.8,46.0,11.13,Cartão de crédito,4
+187,28/03/2026,Cohama,Não,6.1,44.0,24.8,Cartão de débito,4
+188,28/03/2026,São Francisco,Não,5.3,31.0,49.8,Pix,5
+189,28/03/2026,Renascença,Não,4.3,34.0,21.45,Pix,4
+190,28/03/2026,Centro,Não,2.4,22.0,55.29,Dinheiro,
+191,28/03/2026,Calhau,Não,7.1,37.0,110.32,Cartão de débito,5
+192,28/03/2026,Cohama,Não,5.0,46.0,63.31,Dinheiro,4
+193,28/03/2026,Cohab,Não,8.2,45.0,75.98,Cartão de crédito,4
+194,28/03/2026,Cohama,Não,7.1,43.0,56.57,Dinheiro,4
+195,28/03/2026,Centro,Não,1.0,22.0,38.96,Pix,3
+196,28/03/2026,Turu,Não,8.8,40.0,47.57,Cartão de crédito,5
+197,29/03/2026,Anil,Sim,5.1,52.0,47.5,Cartão de crédito,4
+198,29/03/2026,Cohama,Sim,6.6,52.0,41.19,Cartão de crédito,
+199,29/03/2026,Renascença,Sim,2.4,34.0,67.11,Cartão de crédito,3
+200,29/03/2026,Anil,Sim,4.8,53.0,21.0,Pix,5
+201,29/03/2026,Renascença,Sim,5.2,42.0,46.92,Cartão de crédito,4
+202,29/03/2026,Cohama,Sim,4.4,,43.84,Pix,4
+203,29/03/2026,Turu,Sim,6.2,42.0,24.61,Cartão de débito,4
+204,29/03/2026,Anil,Sim,3.6,33.0,30.54,Pix,5
+205,29/03/2026,Turu,Sim,8.1,38.0,39.67,Pix,5
+206,29/03/2026,Centro,Sim,3.7,42.0,16.46,Pix,4
+207,29/03/2026,São Francisco,Sim,5.1,39.0,16.94,Dinheiro,3
+208,30/03/2026,Turu,Sim,8.2,54.0,46.49,Cartão de crédito,3
+209,30/03/2026,Centro,Sim,1.8,36.0,18.93,Dinheiro,5
+210,30/03/2026,Anil,Sim,6.0,45.0,38.58,Cartão de crédito,4
+211,30/03/2026,Cohama,Sim,5.0,44.0,48.33,Pix,4
+212,30/03/2026,São Francisco,Sim,3.1,27.0,30.48,Pix,5
+213,31/03/2026,Renascença,Não,3.1,28.0,56.17,Pix,5
+214,31/03/2026,Cohab,Não,8.9,45.0,21.03,Pix,4
+215,31/03/2026,Turu,Não,4.8,34.0,69.08,Cartão de crédito,5
+216,31/03/2026,Centro,Não,2.9,17.0,14.08,Pix,4
+217,31/03/2026,Cohama,Não,4.3,22.0,37.4,Cartão de crédito,5
+218,31/03/2026,Cohama,Não,6.4,39.0,82.27,Cartão de crédito,4
+219,01/04/2026,Turu,Não,8.1,43.0,36.67,Cartão de débito,5
+220,01/04/2026,Renascença,Não,4.4,32.0,29.81,Pix,5
+221,01/04/2026,Anil,Não,5.4,30.0,52.45,Cartão de crédito,5
+222,02/04/2026,Anil,Não,3.5,24.0,43.19,Pix,5
+223,02/04/2026,São Francisco,Não,1.4,28.0,40.6,Cartão de crédito,4
+224,02/04/2026,Anil,Não,2.1,28.0,20.67,Cartão de crédito,
+225,02/04/2026,Calhau,Não,6.3,33.0,32.2,Pix,
+226,02/04/2026,Calhau,Não,6.2,27.0,48.17,Dinheiro,5
+227,03/04/2026,Cohab,Sim,6.6,52.0,47.66,Cartão de débito,4
+228,03/04/2026,Renascença,Sim,3.3,33.0,70.3,Pix,5
+229,03/04/2026,Anil,Sim,5.3,41.0,59.91,Pix,3
+230,03/04/2026,Anil,Sim,4.4,32.0,48.65,Cartão de débito,5
+231,03/04/2026,Renascença,Sim,4.7,33.0,32.39,Cartão de crédito,3
+232,03/04/2026,Turu,Sim,9.8,53.0,45.46,Pix,4
+233,03/04/2026,Anil,Sim,2.3,37.0,38.44,Dinheiro,5
+234,03/04/2026,São Francisco,Sim,2.9,38.0,22.15,Pix,3
+235,03/04/2026,Centro,Sim,5.3,49.0,42.26,Cartão de débito,4
+236,03/04/2026,Cohab,Sim,8.5,51.0,39.89,Cartão de crédito,3
+237,03/04/2026,Cohama,Sim,7.1,39.0,37.14,Cartão de débito,
+238,03/04/2026,Centro,Sim,4.8,43.0,22.41,Cartão de crédito,4
+239,03/04/2026,Centro,Sim,3.4,33.0,60.45,Cartão de crédito,4
+240,03/04/2026,Renascença,Sim,3.8,44.0,53.68,Cartão de crédito,5
+241,04/04/2026,Cohab,Sim,7.6,45.0,25.14,Pix,4
+242,04/04/2026,Centro,Sim,4.0,32.0,143.21,Pix,4
+243,04/04/2026,Turu,Sim,7.6,41.0,87.16,Cartão de crédito,5
+244,04/04/2026,Turu,Sim,7.8,43.0,78.11,Pix,4
+244,04/04/2026,Turu,Sim,7.8,43.0,78.11,Pix,4
+245,04/04/2026,Turu,Sim,6.3,49.0,69.81,Dinheiro,3
+246,04/04/2026,Renascença,Sim,5.7,33.0,40.3,Pix,
+247,04/04/2026,Cohab,Sim,8.1,48.0,37.84,Dinheiro,4
+248,04/04/2026,calhau,Sim,7.0,45.0,33.64,Cartão de débito,3
+249,04/04/2026,São Francisco,sim,3.5,37.0,62.32,Dinheiro,3
+250,04/04/2026,Renascença,Sim,4.5,41.0,32.85,Dinheiro,5
+251,04/04/2026,Turu,Sim,7.2,35.0,57.18,Pix,5
+252,04/04/2026,Anil,Sim,5.8,49.0,81.57,Dinheiro,4
+253,05/04/2026,Renascença,Não,2.7,18.0,16.17,Cartão de débito,4
+254,05/04/2026,Centro,Não,3.8,26.0,44.88,Pix,5
+255,05/04/2026,Centro,Não,2.2,24.0,64.7,Pix,4
+256,05/04/2026,Cohama,Não,4.7,41.0,64.13,Cartão de débito,4
+257,05/04/2026,Centro,Não,3.8,27.0,44.97,Pix,4
+258,05/04/2026,Cohab,Não,7.1,33.0,17.76,Pix,
+259,05/04/2026,Cohama,Não,4.0,34.0,76.7,Cartão de crédito,5
+260,05/04/2026,Cohama,Não,6.3,31.0,44.25,Cartão de débito,5
+261,05/04/2026,Centro,Não,2.1,17.0,15.33,Pix,5
+262,05/04/2026,Cohama,Não,6.5,35.0,24.93,Dinheiro,5
+263,05/04/2026,São Francisco,Não,3.3,32.0,23.99,Pix,5
+264,06/04/2026,Turu,Sim,7.1,39.0,24.73,Cartão de crédito,3
+265,06/04/2026,Turu,Sim,7.4,41.0,31.11,Cartão de crédito,5
+266,06/04/2026,Centro,Sim,0.9,26.0,27.43,Cartão de crédito,4
+267,06/04/2026,Anil,Sim,5.0,34.0,29.82,Cartão de crédito,4
+268,06/04/2026,Renascença,Sim,3.0,22.0,34.09,Pix,4
+269,2026-04-06,Cohama,Sim,5.0,53.0,41.49,Pix,3
+270,06/04/2026,Anil,Sim,5.3,36.0,60.86,Dinheiro,4
+271,06/04/2026,Centro,Sim,3.2,32.0,35.81,Pix,4
+272,07/04/2026,Cohama,Sim,7.0,46.0,35.23,Pix,5
+273,07/04/2026,Cohama,Sim,6.9,35.0,44.6,Pix,5
+274,08/04/2026,Turu,Não,6.6,33.0,21.93,Cartão de débito,5
+275,08/04/2026,Centro,Não,4.2,31.0,48.25,Cartão de débito,
+276,08/04/2026,São Francisco,Não,6.2,34.0,29.97,Cartão de crédito,5
+277,08/04/2026,Cohama,Não,7.3,39.0,24.53,Cartão de débito,5
+278,2026-04-08,Turu,Não,9.6,51.0,40.26,Dinheiro,4
+279,09/04/2026,Anil,Sim,3.2,39.0,12.54,Pix,4
+280,09/04/2026,São Francisco,Sim,2.9,39.0,33.83,Pix,5
+281,09/04/2026,Cohab,Sim,9.7,49.0,46.18,Pix,5
+282,09/04/2026,Cohab,Sim,7.6,41.0,25.86,Cartão de crédito,5
+283,09/04/2026,São Francisco,Sim,2.2,37.0,23.31,Pix,5
+284,09/04/2026,Cohab,Sim,8.6,55.0,32.4,Cartão de crédito,4
+284,09/04/2026,Cohab,Sim,8.6,55.0,32.4,Cartão de crédito,4
+285,09/04/2026,Cohab,Sim,6.8,57.0,45.73,Cartão de crédito,4
+286,10/04/2026,Centro,Não,0.6,18.0,41.49,Pix,5
+287,10/04/2026,Cohama,Não,3.4,23.0,48.58,Pix,4
+288,10/04/2026,Cohab,Não,9.7,52.0,38.75,Cartão de crédito,4
+289,10/04/2026,Cohab,Não,8.7,48.0,42.92,Pix,4
+290,10/04/2026,Anil,nao,6.0,31.0,17.93,Dinheiro,5
+291,11/04/2026,Anil,Sim,4.0,39.0,48.22,Pix,5
+292,11/04/2026,Renascença,Sim,5.1,40.0,41.6,Pix,5
+293,11/04/2026,Cohama,Sim,6.7,46.0,28.1,Pix,4
+294,11/04/2026,Centro,Sim,5.6,40.0,48.91,Cartão de débito,4
+295,11/04/2026,São Francisco,Sim,3.0,37.0,28.23,Pix,5
+296,11/04/2026,Centro,Sim,3.4,44.0,38.76,Dinheiro,5
+297,11/04/2026,Turu,Sim,6.6,42.0,26.46,Cartão de débito,4
+298,11/04/2026,Turu,Sim,7.4,53.0,27.63,Dinheiro,4
+299,11/04/2026,Renascença,Sim,4.9,36.0,54.86,Pix,4
+300,11/04/2026,Centro,Sim,4.6,44.0,53.1,Pix,5
+301,11/04/2026,São Francisco,Sim,2.6,30.0,27.58,Cartão de crédito,4
+302,11/04/2026,Renascença,Sim,4.9,41.0,50.22,Pix,
+303,11/04/2026,Calhau,Sim,9.0,54.0,17.49,Dinheiro,3
+304,11/04/2026,Anil,Sim,4.9,38.0,99.97,Cartão de crédito,5
+305,12/04/2026,Cohama,Não,5.4,33.0,42.13,Cartão de crédito,5
+306,12/04/2026,Turu,Não,7.0,,53.24,Pix,5
+307,2026-04-12,São Francisco,Não,5.1,44.0,27.39,Pix,4
+308,12/04/2026,Turu,Não,6.7,29.0,42.17,Cartão de crédito,5
+309,12/04/2026,Anil,Não,3.7,31.0,43.29,Pix,5
+310,12/04/2026,Calhau,Não,7.1,33.0,22.67,Cartão de crédito,4
+311,12/04/2026,Centro,Não,3.0,26.0,26.95,Pix,5
+312,13/04/2026,Cohab,Não,7.6,40.0,68.34,Dinheiro,
+313,13/04/2026,Turu,Não,4.6,38.0,23.76,Cartão de crédito,5
+314,13/04/2026,Calhau,Não,7.2,25.0,28.41,Pix,5
+315,13/04/2026,Cohama,Não,6.9,42.0,36.73,Cartão de crédito,4
+316,14/04/2026,Cohama,Sim,7.1,48.0,10.19,Pix,5
+317,15/04/2026,Cohab,Não,9.3,60.0,62.61,Pix,4
+318,15/04/2026,Centro,Não,4.4,29.0,68.32,Pix,5
+319,15/04/2026,Anil,Não,4.4,29.0,32.44,Cartão de débito,
+320,15/04/2026,Turu,Não,7.9,39.0,96.63,Cartão de crédito,5
+321,15/04/2026,Centro,Não,4.0,32.0,74.88,Cartão de débito,5
+322,15/04/2026,Cohab,Não,8.2,45.0,110.55,Cartão de crédito,5
+323,16/04/2026,Anil,Não,6.8,39.0,63.42,Cartão de débito,3
+324,16/04/2026,Centro,Não,3.0,24.0,42.02,Dinheiro,5
+325,16/04/2026,Cohab,Não,9.5,55.0,37.13,Pix,4
+326,16/04/2026,Calhau,Não,5.3,33.0,29.63,Pix,5
+327,17/04/2026,Renascença,Sim,4.0,33.0,57.69,Pix,4
+328,17/04/2026,Cohab,Sim,10.4,55.0,13.5,Pix,3
+329,2026-04-17,Calhau,Sim,6.4,44.0,57.72,Cartão de crédito,4
+330,17/04/2026,Cohab,Sim,7.8,40.0,54.64,Pix,4
+331,17/04/2026,São Francisco,Sim,4.3,29.0,46.48,Cartão de crédito,4
+332,17/04/2026,Centro,Sim,2.8,31.0,52.72,Cartão de crédito,5
+333,17/04/2026,Calhau,Sim,5.7,38.0,19.27,Pix,4
+334,17/04/2026,Anil,Sim,4.4,34.0,82.19,Pix,4
+335,17/04/2026,Anil,Sim,6.6,41.0,30.43,Pix,3
+336,17/04/2026,Cohab,Sim,8.2,60.0,33.25,Pix,
+337,17/04/2026,Cohama,Sim,5.3,42.0,91.83,Pix,5
+338,17/04/2026,Anil,Sim,5.1,,26.28,Pix,3
+339,17/04/2026,São Francisco,Sim,3.8,43.0,38.15,Cartão de débito,5
+340,17/04/2026,Turu,Sim,8.4,56.0,130.53,Pix,4
+341,17/04/2026,São Francisco,Sim,4.5,36.0,33.74,Dinheiro,4
+342,18/04/2026,Turu,Sim,6.8,35.0,17.07,Pix,4
+343,18/04/2026,Centro,Sim,1.6,27.0,28.55,Pix,5
+344,18/04/2026,Cohama,Sim,6.0,41.0,33.28,Dinheiro,5
+345,18/04/2026,Anil,Sim,5.0,29.0,44.49,Cartão de crédito,5
+346,18/04/2026,São Francisco,Sim,2.4,35.0,39.8,Pix,4
+347,18/04/2026,Turu,Sim,8.5,60.0,40.41,Dinheiro,
+348,18/04/2026,Renascença,Sim,3.6,43.0,109.38,Cartão de crédito,
+349,18/04/2026,Renascença,Sim,6.0,47.0,45.24,Cartão de crédito,5
+350,2026-04-18,Calhau,Sim,7.6,58.0,47.53,Cartão de crédito,4
+351,18/04/2026,Centro,Sim,5.0,42.0,58.1,Pix,4
+352,2026-04-18,Cohab,Sim,10.2,60.0,18.72,Cartão de crédito,5
+353,19/04/2026,Centro,Não,2.6,32.0,31.69,Cartão de crédito,5
+354,19/04/2026,Cohab,Não,8.7,43.0,64.75,Dinheiro,3
+355,19/04/2026,Cohama,Não,6.8,41.0,48.59,Cartão de crédito,5
+356,19/04/2026,Cohab,Não,7.9,40.0,100.41,Pix,5
+357,19/04/2026,Cohama,Não,5.9,33.0,15.83,Cartão de débito,4
+358,20/04/2026,Cohama,Sim,6.5,35.0,49.96,Pix,5
+359,20/04/2026,Turu,Sim,7.7,49.0,48.02,Pix,3
+360,20/04/2026,Renascença,Sim,6.1,380.0,62.53,Cartão de débito,5
+361,20/04/2026,Anil,Sim,6.2,45.0,76.29,Cartão de débito,5
+362,20/04/2026,Anil,Sim,7.6,52.0,55.75,Cartão de crédito,
+363,20/04/2026,São Francisco,Sim,3.8,26.0,64.54,Pix,5
+364,20/04/2026,Cohama,Sim,6.2,52.0,27.01,Cartão de débito,
+365,20/04/2026,Centro,Sim,1.4,20.0,58.6,Pix,5
+366,20/04/2026,Turu,Sim,6.7,46.0,61.48,Cartão de débito,5
+367,21/04/2026,Cohab,Sim,10.3,52.0,39.68,Cartão de crédito,3
+368,21/04/2026,Cohama,Sim,6.0,51.0,69.64,Pix,4
+369,21/04/2026,Anil,Sim,4.3,42.0,38.88,Cartão de débito,4
+370,21/04/2026,Turu,Sim,7.3,58.0,32.1,Cartão de crédito,5
+371,21/04/2026,Renascença,Sim,2.2,40.0,27.88,Cartão de crédito,
+372,22/04/2026,Anil,Sim,3.8,33.0,34.59,Cartão de crédito,4
+373,22/04/2026,Centro,Sim,2.5,32.0,40.09,Pix,5
+374,23/04/2026,Centro,Não,3.5,36.0,36.61,Pix,4
+375,23/04/2026,renascenca,Não,4.7,22.0,36.31,Pix,4
+376,23/04/2026,Anil,Não,3.8,29.0,34.31,Cartão de débito,
+377,23/04/2026,Calhau,Não,6.7,40.0,27.44,Pix,4
+378,23/04/2026,Centro,Não,4.4,32.0,37.36,Cartão de débito,3
+379,23/04/2026,Centro,Não,2.9,26.0,55.59,Cartão de débito,4
+380,24/04/2026,cohama,Não,3.9,31.0,31.08,Cartão de crédito,4
+381,24/04/2026,Cohama,Não,8.2,35.0,23.9,Dinheiro,5
+382,24/04/2026,Turu,Não,7.5,38.0,26.44,Cartão de débito,5
+383,24/04/2026,Turu,Não,6.5,41.0,27.82,Pix,5
+384,24/04/2026,Cohab,Não,9.8,45.0,37.52,Cartão de débito,4
+385,24/04/2026,Centro,Não,2.5,16.0,42.57,Cartão de crédito,4
+386,25/04/2026,Calhau,Não,7.5,36.0,19.54,Cartão de crédito,
+387,25/04/2026,Renascença,Não,3.7,18.0,89.0,Cartão de crédito,5
+388,25/04/2026,Anil,Não,5.7,34.0,37.57,Pix,5
+389,25/04/2026,Centro,Não,2.4,28.0,25.66,Pix,4
+390,25/04/2026,Calhau,Não,7.8,44.0,42.2,Pix,4
+391,25/04/2026,Cohama,Não,5.5,43.0,38.52,Dinheiro,4
+392,25/04/2026,Cohama,Não,6.8,42.0,36.02,Pix,4
+393,25/04/2026,Cohama,Não,7.2,45.0,26.0,Dinheiro,4
+394,25/04/2026,Calhau,Não,4.2,32.0,21.78,Pix,4
+395,25/04/2026,Cohama,Não,5.4,34.0,31.79,Pix,5
+396,25/04/2026,Cohama,Não,7.0,30.0,46.27,Dinheiro,4
+397,25/04/2026,Centro,Não,2.9,38.0,96.16,Cartão de crédito,
+398,25/04/2026,Centro,Não,4.2,36.0,25.84,Pix,4
+399,25/04/2026,São Francisco,Não,3.8,37.0,41.84,Cartão de crédito,5
+400,25/04/2026,Centro,Não,3.9,26.0,25.27,Pix,4
+401,25/04/2026,Calhau,Não,7.7,40.0,77.01,Cartão de débito,5
+402,26/04/2026,Calhau,Não,7.3,35.0,160.26,Cartão de crédito,4
+403,26/04/2026,Renascença,Não,6.3,37.0,52.33,Cartão de crédito,4
+404,26/04/2026,Centro,Não,0.7,21.0,14.74,Pix,5
+405,26/04/2026,Centro,Não,3.5,30.0,60.47,Cartão de débito,5
+406,26/04/2026,Anil,Não,5.4,37.0,43.11,Dinheiro,4
+407,27/04/2026,Renascença,Não,3.7,25.0,30.02,Pix,5
+408,27/04/2026,Renascença,Não,3.5,33.0,31.43,Cartão de crédito,5
+409,28/04/2026,Cohab,Não,8.5,30.0,47.5,Pix,5
+410,28/04/2026,Centro,Não,1.8,29.0,29.23,Pix,4
+411,28/04/2026,Cohab,Não,7.7,46.0,57.99,Cartão de crédito,3
+412,28/04/2026,Calhau,Não,5.6,40.0,68.73,Cartão de débito,4
+413,28/04/2026,Renascença,Não,2.4,34.0,33.77,Cartão de crédito,5
+414,28/04/2026,Centro,Não,3.0,25.0,38.11,Cartão de débito,5
+415,28/04/2026,Renascença,Não,5.4,41.0,23.89,Pix,4
+416,29/04/2026,Anil,Sim,3.5,36.0,46.39,Pix,5
+417,29/04/2026,Renascença,Sim,6.2,41.0,100.9,Pix,5
+418,29/04/2026,Calhau,Sim,6.5,42.0,42.67,Pix,4
+419,29/04/2026,Calhau,Sim,5.8,57.0,38.85,Pix,4
+420,29/04/2026,Cohab,Sim,6.9,44.0,44.47,Pix,4
+421,30/04/2026,Cohab,Sim,9.5,52.0,70.96,Cartão de débito,5
+422,30/04/2026,Anil,Sim,4.7,37.0,16.64,Cartão de crédito,4
+423,30/04/2026,Renascença,Sim,7.3,46.0,33.46,Cartão de débito,5
+424,30/04/2026,Renascença,Sim,3.7,43.0,47.96,Cartão de débito,4
+425,30/04/2026,Anil,Sim,3.5,46.0,48.47,Pix,4
+426,30/04/2026,renascenca,Sim,3.8,42.0,21.95,Dinheiro,5
+427,30/04/2026,Calhau,Sim,7.2,40.0,47.5,Pix,5
+428,01/05/2026,Centro,Não,3.6,34.0,76.75,Pix,4
+429,01/05/2026,Turu,nao,7.4,37.0,24.23,Pix,4
+430,01/05/2026,Centro,Não,2.6,33.0,44.24,Cartão de débito,5
+431,01/05/2026,Cohab,Não,8.5,45.0,49.2,Dinheiro,4
+432,01/05/2026,Anil,Não,5.2,24.0,57.21,Cartão de débito,4
+433,01/05/2026,Centro,Não,0.9,13.0,64.82,Pix,4
+434,01/05/2026,Centro,Não,2.4,22.0,56.41,Dinheiro,4
+435,2026-05-01,Centro,Não,4.2,38.0,29.99,Pix,4
+436,01/05/2026,Centro,Não,1.6,31.0,30.1,Cartão de crédito,5
+437,2026-05-02,Anil,Não,6.3,36.0,41.27,Dinheiro,5
+438,02/05/2026,Turu,Não,6.5,39.0,69.89,Cartão de crédito,5
+439,02/05/2026,Centro,Não,3.9,26.0,37.75,Cartão de crédito,4
+440,2026-05-02,Calhau,Não,6.7,42.0,51.72,Pix,5
+441,02/05/2026,Cohab,Não,9.0,,47.77,Dinheiro,4
+442,02/05/2026,Centro,Não,2.3,22.0,24.38,Pix,5
+443,02/05/2026,Cohab,Não,10.9,50.0,158.27,Pix,4
+444,02/05/2026,Cohama,nao,6.4,42.0,38.43,Cartão de crédito,5
+445,02/05/2026,Anil,Não,3.9,32.0,38.08,Cartão de crédito,4
+446,02/05/2026,Centro,nao,2.7,17.0,29.54,Pix,5
+447,02/05/2026,Renascença,Não,5.3,30.0,47.14,Cartão de crédito,4
+448,02/05/2026,Renascença,Não,3.1,34.0,55.14,Cartão de débito,5
+449,03/05/2026,Turu,Não,8.3,35.0,26.01,Pix,4
+450,03/05/2026,Cohama,Não,4.3,26.0,42.05,Dinheiro,5
+451,03/05/2026,São Francisco,Não,1.9,22.0,64.14,Cartão de crédito,5
+452,03/05/2026,Turu,Não,7.1,46.0,49.06,Cartão de crédito,5
+453,03/05/2026,Renascença,Não,5.7,32.0,41.2,Cartão de crédito,5
+453,03/05/2026,Renascença,Não,5.7,32.0,41.2,Cartão de crédito,5
+454,03/05/2026,Centro,nao,4.2,33.0,22.36,Cartão de crédito,5
+455,03/05/2026,Turu,Não,9.2,46.0,19.15,Cartão de crédito,4
+456,03/05/2026,São Francisco,Não,2.4,25.0,53.36,Pix,5
+457,04/05/2026,Centro,Não,1.6,29.0,27.56,Pix,5
+458,04/05/2026,Cohama,Não,6.4,32.0,22.03,Cartão de débito,5
+459,04/05/2026,Anil,Não,4.9,,62.47,Pix,5
+459,04/05/2026,Anil,Não,4.9,,62.47,Pix,5
+460,04/05/2026,Renascença,Não,6.5,32.0,34.75,Cartão de débito,4
+461,04/05/2026,turu,Não,9.4,43.0,48.32,Pix,4
+462,04/05/2026,Calhau,Não,5.5,41.0,34.92,Pix,4
+463,05/05/2026,Cohama,Não,3.5,24.0,33.79,Cartão de crédito,5
+464,06/05/2026,Cohab,Não,8.2,44.0,32.37,Cartão de débito,4
+465,06/05/2026,Anil,Não,5.5,34.0,33.16,Pix,
+466,06/05/2026,Cohama,Não,7.1,45.0,162.36,Dinheiro,5
+467,06/05/2026,Renascença,Não,3.3,25.0,32.21,Pix,5
+468,06/05/2026,Centro,Não,4.3,36.0,37.61,Cartão de crédito,5
+469,06/05/2026,Centro,Não,1.1,19.0,43.57,Pix,5
+470,07/05/2026,Centro,Não,2.7,25.0,50.38,Pix,4
+471,07/05/2026,Cohab,Não,9.4,56.0,57.51,Pix,4
+472,07/05/2026,Cohama,Não,6.2,40.0,26.77,Cartão de débito,5
+473,07/05/2026,Anil,Não,4.0,28.0,11.98,Pix,5
+474,07/05/2026,Turu,Não,6.3,38.0,39.44,Cartão de crédito,5
+475,07/05/2026,Renascença,Não,5.1,26.0,41.0,Pix,5
+476,07/05/2026,Cohab,Não,8.2,33.0,20.81,Cartão de crédito,5
+477,07/05/2026,Centro,Não,3.8,28.0,26.2,Dinheiro,5
+478,08/05/2026,Renascença,Sim,2.4,28.0,25.25,Cartão de crédito,5
+479,08/05/2026,Turu,Sim,7.2,36.0,32.38,Dinheiro,5
+480,08/05/2026,Cohama,Sim,7.3,39.0,23.07,Cartão de crédito,5
+481,08/05/2026,Renascença,Sim,4.5,26.0,16.28,Pix,
+482,08/05/2026,cohab,Sim,8.6,52.0,61.87,Pix,5
+483,08/05/2026,Centro,Sim,2.9,41.0,26.04,Cartão de crédito,5
+484,08/05/2026,Cohab,Sim,9.1,65.0,57.78,Dinheiro,5
+485,08/05/2026,São Francisco,Sim,3.6,29.0,51.25,Cartão de crédito,5
+486,09/05/2026,Centro,Sim,3.1,36.0,34.19,Pix,4
+487,09/05/2026,Anil,Sim,6.2,41.0,39.77,Cartão de crédito,5
+488,09/05/2026,Cohab,Sim,9.4,63.0,27.64,Pix,3
+489,09/05/2026,Anil,sim,5.9,44.0,21.42,Pix,3
+490,09/05/2026,Turu,Sim,10.0,64.0,17.23,Cartão de débito,4
+491,09/05/2026,Cohama,Sim,5.6,49.0,51.82,Cartão de crédito,5
+492,09/05/2026,Calhau,Sim,6.2,51.0,40.78,Dinheiro,5
+493,09/05/2026,São Francisco,Sim,5.1,47.0,65.8,Cartão de débito,4
+494,09/05/2026,cohab,Sim,8.2,43.0,26.31,Pix,4
+495,09/05/2026,Anil,Sim,4.9,,65.74,Cartão de débito,5
+496,09/05/2026,Cohama,Sim,7.6,53.0,23.67,Pix,5
+497,10/05/2026,Centro,Sim,3.0,39.0,29.16,Pix,4
+498,10/05/2026,Renascença,Sim,3.4,46.0,48.09,Pix,3
+499,10/05/2026,Anil,Sim,6.9,46.0,72.83,Pix,5
+499,10/05/2026,Anil,Sim,6.9,46.0,72.83,Pix,5
+500,10/05/2026,São Francisco,Sim,4.6,38.0,59.64,Cartão de débito,5
+501,2026-05-10,Turu,Sim,7.3,50.0,35.88,Pix,5
+502,10/05/2026,São Francisco,Sim,2.6,370.0,28.96,Pix,5
+503,10/05/2026,Renascença,Sim,5.6,41.0,36.77,Pix,5
+504,10/05/2026,Centro,Sim,3.9,38.0,22.98,Pix,5
+505,10/05/2026,Anil,Sim,5.9,37.0,50.44,Pix,5
+506,10/05/2026,Centro,Sim,3.4,36.0,30.76,Pix,5
+507,10/05/2026,Anil,Sim,5.7,35.0,54.07,Pix,5
+508,10/05/2026,cohama,Sim,6.4,57.0,25.52,Pix,3
+509,11/05/2026,Cohab,Sim,8.0,47.0,18.2,Pix,5
+510,11/05/2026,Cohama,Sim,4.3,48.0,41.74,Pix,3
+511,11/05/2026,Centro,sim,3.9,37.0,54.07,Pix,4
+512,11/05/2026,Centro,Sim,0.8,34.0,69.15,Pix,5
+513,11/05/2026,Cohama,Sim,6.4,41.0,27.18,Cartão de débito,4
+514,12/05/2026,Cohab,Sim,8.4,47.0,35.76,Cartão de crédito,5
+515,12/05/2026,Centro,Sim,4.6,40.0,76.96,Cartão de débito,5
+516,12/05/2026,Renascença,Sim,5.2,44.0,36.42,Pix,4
+517,12/05/2026,Renascença,Sim,4.5,42.0,33.34,Pix,
+518,12/05/2026,Cohama,Sim,6.0,37.0,18.53,Pix,5
+519,12/05/2026,São Francisco,Sim,4.2,27.0,21.92,Pix,4
+520,12/05/2026,Centro,Sim,2.2,33.0,30.42,Cartão de crédito,5
+521,12/05/2026,São Francisco,sim,2.2,34.0,23.44,Cartão de débito,5
+522,12/05/2026,Cohab,Sim,9.4,54.0,16.9,Pix,5
+523,12/05/2026,São Francisco,Sim,2.7,33.0,25.08,Dinheiro,
+524,12/05/2026,Cohama,Sim,5.1,37.0,51.17,Pix,4
+525,2026-05-12,Turu,Sim,7.3,46.0,49.98,Pix,4
+526,12/05/2026,Centro,Sim,2.1,27.0,57.17,Pix,5
+527,2026-05-12,Calhau,Sim,6.6,50.0,61.61,Cartão de crédito,4
+528,12/05/2026,Turu,Sim,7.8,53.0,45.92,Pix,3
+529,13/05/2026,Turu,Não,6.9,29.0,28.76,Cartão de crédito,5
+530,13/05/2026,Calhau,Não,6.1,26.0,60.64,Pix,5
+531,13/05/2026,Centro,Não,2.2,24.0,56.88,Cartão de crédito,5
+532,13/05/2026,Calhau,Não,6.3,29.0,48.36,Pix,4
+533,13/05/2026,Cohama,Não,6.4,41.0,39.28,Cartão de crédito,5
+534,13/05/2026,Anil,Não,6.1,41.0,33.19,Cartão de crédito,5
+535,14/05/2026,Renascença,Sim,6.1,55.0,23.41,Pix,4
+536,14/05/2026,São Francisco,Sim,2.9,32.0,81.2,Dinheiro,5
+537,14/05/2026,Turu,Sim,7.3,38.0,25.15,Dinheiro,
+537,14/05/2026,Turu,Sim,7.3,38.0,25.15,Dinheiro,
+538,14/05/2026,centro,Sim,2.1,31.0,46.32,Dinheiro,3
+539,14/05/2026,Renascença,Sim,4.7,40.0,48.5,Pix,4
+540,14/05/2026,Cohab,Sim,8.2,57.0,29.1,Cartão de débito,4
+541,14/05/2026,Anil,Sim,4.6,46.0,70.41,Pix,
+542,14/05/2026,Renascença,Sim,4.2,44.0,44.88,Pix,3
+543,15/05/2026,Turu,Sim,7.6,35.0,38.77,Cartão de crédito,5
+544,15/05/2026,Centro,Sim,3.7,33.0,21.99,Pix,
+545,15/05/2026,Renascença,Sim,3.1,35.0,33.66,Pix,
+546,15/05/2026,São Francisco,Sim,2.1,42.0,18.69,Dinheiro,5
+547,2026-05-15,Centro,Sim,3.4,40.0,40.77,Cartão de crédito,4
+548,15/05/2026,Cohama,Sim,4.5,42.0,24.4,Pix,
+549,15/05/2026,Centro,Sim,2.4,42.0,46.79,Pix,4
+550,15/05/2026,Centro,Sim,1.8,29.0,35.95,Pix,4
+551,15/05/2026,Renascença,Sim,1.7,25.0,53.64,Cartão de crédito,4
+552,15/05/2026,São Francisco,Sim,2.7,36.0,54.0,Pix,3
+553,15/05/2026,Centro,sim,1.1,44.0,19.73,Pix,4
+554,15/05/2026,Cohama,Sim,7.6,63.0,32.65,Pix,2
+555,16/05/2026,Calhau,Sim,6.8,49.0,46.78,Pix,3
+556,16/05/2026,Turu,Sim,7.5,54.0,57.72,Cartão de crédito,3
+557,16/05/2026,Renascença,Sim,3.2,40.0,47.37,Dinheiro,5
+558,16/05/2026,Calhau,Sim,7.9,53.0,41.71,Pix,4
+559,16/05/2026,Turu,Sim,6.5,50.0,70.57,Pix,5
+560,16/05/2026,Cohama,Sim,5.9,43.0,29.16,Cartão de crédito,4
+561,17/05/2026,Calhau,Sim,4.6,41.0,44.95,Cartão de crédito,4
+562,17/05/2026,Renascença,Sim,4.9,39.0,56.54,Pix,5
+563,17/05/2026,Cohama,Sim,5.6,35.0,28.14,Cartão de crédito,4
+564,17/05/2026,Renascença,Sim,5.9,38.0,45.95,Dinheiro,4
+565,17/05/2026,Calhau,Sim,7.2,44.0,63.77,Cartão de débito,4
+566,17/05/2026,Renascença,Sim,4.8,46.0,45.74,Cartão de crédito,5
+567,17/05/2026,São Francisco,Sim,3.1,38.0,27.74,Pix,5
+568,17/05/2026,Centro,Sim,3.8,48.0,43.68,Cartão de crédito,5
+569,17/05/2026,Anil,sim,4.6,40.0,44.16,Pix,3
+570,17/05/2026,Anil,Sim,3.9,32.0,30.27,Cartão de débito,5
+571,17/05/2026,Cohama,sim,4.5,37.0,52.68,Cartão de crédito,4
+572,17/05/2026,São Francisco,Sim,6.1,44.0,29.61,Cartão de crédito,4
+573,17/05/2026,Centro,Sim,3.0,26.0,26.23,Cartão de débito,
+574,17/05/2026,Turu,sim,7.3,48.0,60.35,Pix,4
+575,17/05/2026,Cohab,sim,9.2,56.0,59.72,Cartão de crédito,4
+576,17/05/2026,Centro,Sim,3.3,42.0,30.16,Pix,
+577,18/05/2026,Cohama,Não,5.8,44.0,23.4,Cartão de crédito,2
+578,18/05/2026,Renascença,Não,4.0,27.0,66.58,Dinheiro,5
+579,18/05/2026,Anil,Não,6.2,36.0,27.99,Cartão de crédito,4
+580,18/05/2026,Anil,Não,7.7,41.0,28.66,Cartão de crédito,
+581,18/05/2026,Cohab,Não,9.2,51.0,49.22,Cartão de crédito,4
+582,19/05/2026,Anil,Não,2.1,32.0,78.33,Cartão de débito,5
+583,19/05/2026,centro,Não,2.2,28.0,28.11,Pix,5
+584,19/05/2026,Centro,Não,2.2,20.0,30.25,Pix,4
+585,20/05/2026,Cohama,Não,5.6,34.0,26.06,Cartão de crédito,4
+586,20/05/2026,Turu,Não,7.4,34.0,30.75,Cartão de crédito,5
+587,21/05/2026,Cohab,Não,10.2,38.0,42.2,Cartão de crédito,4
+588,21/05/2026,Anil,Não,4.5,40.0,47.91,Pix,4
+589,21/05/2026,Renascença,Não,4.9,41.0,64.95,Pix,3
+590,21/05/2026,São Francisco,Não,4.1,22.0,36.54,Pix,4
+591,21/05/2026,Cohab,Não,8.4,46.0,65.21,Cartão de débito,4
+592,22/05/2026,Cohama,Sim,8.8,52.0,48.08,Pix,4
+593,22/05/2026,Renascença,Sim,7.0,53.0,58.55,Pix,
+594,22/05/2026,Calhau,Sim,5.5,44.0,19.34,Cartão de crédito,5
+595,22/05/2026,Cohab,Sim,6.1,48.0,105.01,Pix,4
+596,22/05/2026,Centro,sim,4.1,45.0,34.65,Cartão de crédito,4
+597,22/05/2026,Cohab,Sim,8.3,50.0,75.26,Dinheiro,4
+598,22/05/2026,Anil,Sim,4.5,49.0,51.63,Cartão de crédito,3
+599,22/05/2026,Renascença,sim,5.0,43.0,97.28,Cartão de débito,5
+600,22/05/2026,Centro,Sim,3.8,32.0,76.21,Cartão de débito,5
+600,22/05/2026,Centro,Sim,3.8,32.0,76.21,Cartão de débito,5
+601,22/05/2026,Centro,Sim,3.3,35.0,53.97,Pix,4
+601,22/05/2026,Centro,Sim,3.3,35.0,53.97,Pix,4
+602,23/05/2026,Renascença,nao,6.3,35.0,33.28,Cartão de débito,3
+603,23/05/2026,São Francisco,Não,4.7,22.0,66.88,Pix,5
+604,23/05/2026,Calhau,Não,7.8,39.0,59.77,Cartão de crédito,4
+605,23/05/2026,Cohama,Não,6.4,44.0,37.23,Pix,4
+606,23/05/2026,Centro,Não,5.2,36.0,33.98,Pix,4
+607,23/05/2026,Cohama,Não,4.8,41.0,12.9,Dinheiro,4
+608,23/05/2026,Centro,Não,5.0,29.0,29.78,Cartão de débito,
+609,23/05/2026,Calhau,Não,4.6,27.0,72.0,Cartão de débito,5
+610,23/05/2026,Cohab,Não,7.7,51.0,37.16,Pix,5
+611,23/05/2026,Calhau,Não,5.8,35.0,40.45,Pix,5
+612,23/05/2026,Centro,Não,0.5,21.0,41.14,Cartão de débito,5
+613,24/05/2026,Turu,Sim,8.2,47.0,26.4,Pix,4
+614,25/05/2026,Centro,Sim,4.3,42.0,52.24,Pix,5
+615,25/05/2026,Turu,Sim,9.3,60.0,52.45,Pix,4
+616,25/05/2026,Renascença,Sim,4.5,38.0,16.16,Cartão de crédito,4
+617,26/05/2026,Anil,Sim,2.3,35.0,51.09,Cartão de crédito,4
+618,26/05/2026,Centro,Sim,1.2,23.0,28.85,Pix,5
+619,2026-05-27,Calhau,Não,3.9,36.0,49.49,Pix,4
+620,27/05/2026,Centro,Não,1.1,18.0,24.26,Pix,5
+621,27/05/2026,São Francisco,Não,1.7,22.0,32.7,Pix,5
+622,27/05/2026,Renascença,Não,5.1,29.0,55.98,Cartão de crédito,5
+623,28/05/2026,Cohab,Não,8.6,41.0,25.63,Cartão de crédito,4
+624,28/05/2026,Cohama,Não,5.2,43.0,38.98,Pix,4
+625,28/05/2026,Turu,Não,7.4,30.0,76.92,Pix,5
+626,28/05/2026,Renascença,Não,4.3,26.0,70.54,Pix,5
+627,28/05/2026,Anil,nao,6.4,42.0,21.33,Cartão de crédito,4
+628,28/05/2026,Turu,Não,7.7,33.0,37.15,Cartão de crédito,5
+629,28/05/2026,Centro,Não,3.6,31.0,95.45,Pix,4
+630,29/05/2026,Calhau,Sim,6.5,41.0,36.19,Cartão de crédito,5
+631,29/05/2026,Cohab,Sim,11.5,57.0,35.86,Cartão de débito,4
+632,29/05/2026,Calhau,Sim,6.4,52.0,30.64,Cartão de crédito,4
+633,29/05/2026,Anil,Sim,4.6,54.0,28.0,Pix,
+634,29/05/2026,Centro,Sim,4.1,34.0,50.94,Cartão de débito,4
+635,29/05/2026,São Francisco,Sim,4.0,39.0,39.69,Dinheiro,5
+636,29/05/2026,Anil,Sim,4.2,49.0,25.21,Pix,4
+637,29/05/2026,São Francisco,Sim,2.4,29.0,26.14,Pix,4
+638,29/05/2026,São Francisco,Sim,0.9,30.0,32.29,Pix,5
+639,29/05/2026,Renascença,Sim,5.5,38.0,83.16,Pix,4
+640,30/05/2026,Renascença,Não,4.3,39.0,28.88,Cartão de crédito,5
+641,30/05/2026,São Francisco,Não,3.3,26.0,18.5,Cartão de crédito,5
+642,30/05/2026,Cohama,Não,6.4,36.0,41.83,Pix,
+643,30/05/2026,Renascença,Não,4.7,28.0,77.03,Cartão de crédito,5
+644,30/05/2026,Renascença,Não,2.7,26.0,47.7,Pix,5
+645,2026-05-30,São Francisco,Não,4.3,37.0,45.72,Cartão de crédito,4
+646,30/05/2026,Anil,Não,5.0,17.0,70.76,Cartão de débito,5
+647,30/05/2026,Turu,Não,6.7,34.0,47.53,Cartão de crédito,5
+648,30/05/2026,Turu,Não,8.1,47.0,22.97,Cartão de débito,4
+649,30/05/2026,centro,Não,2.1,26.0,36.51,Cartão de crédito,5
+650,31/05/2026,Cohab,Sim,10.5,59.0,49.25,Cartão de débito,4
+651,31/05/2026,Turu,Sim,4.6,37.0,56.96,Pix,5
+652,31/05/2026,cohama,Sim,7.5,47.0,49.92,Dinheiro,5
+653,31/05/2026,Cohama,Sim,5.4,47.0,81.1,Pix,4
+654,31/05/2026,Cohama,Sim,6.4,50.0,59.79,Dinheiro,4
